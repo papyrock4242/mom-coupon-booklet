@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#a92f59">
+  <title>A Gift for Mom</title>
+  <link rel="stylesheet" href="mom.css">
+</head>
+<body>
+  <main class="gift-app" id="giftApp">
+    <section class="gift-cover" id="giftCover">
+      <div class="cover-decoration cover-decoration-top">❧</div>
+      <div class="cover-content">
+        <p class="cover-kicker">A LITTLE SOMETHING FOR</p>
+        <h1>Mom</h1>
+        <div class="cover-rule"></div>
+        <p class="cover-book-title" id="coverBookTitle">Little Things, Just for You</p>
+        <p class="cover-from" id="coverFrom">With love</p>
+        <button class="open-button" id="openGift" type="button">Open your gift</button>
+      </div>
+      <div class="cover-decoration cover-decoration-bottom">❧</div>
+    </section>
+
+    <section class="booklet" id="booklet" hidden>
+      <header class="booklet-header">
+        <div>
+          <p class="mini-label">YOUR COUPON BOOK</p>
+          <h2 id="bookletTitle">Little Things, Just for You</h2>
+        </div>
+        <button class="quiet-button" id="backToCover" type="button">Close</button>
+      </header>
+
+      <div class="progress-block">
+        <div class="progress-copy">
+          <span id="progressText">0 of 12 lovely things enjoyed</span>
+          <span id="couponPosition">Coupon 1 of 12</span>
+        </div>
+        <div class="progress-track"><div class="progress-fill" id="progressFill"></div></div>
+      </div>
+
+      <div class="coupon-stage">
+        <article class="digital-coupon" id="digitalCoupon">
+          <div class="coupon-topline">
+            <span id="couponNumber">COUPON 01</span>
+            <span class="love-mark">♥</span>
+          </div>
+          <div class="coupon-copy">
+            <p class="for-you">THIS ONE IS FOR YOU</p>
+            <h3 id="couponTitle">Breakfast in Bed</h3>
+            <p id="couponDetail">Your favorite breakfast, made and delivered with love.</p>
+          </div>
+          <div class="redeemed-stamp" id="redeemedStamp" hidden>
+            <strong>ENJOYED</strong>
+            <span id="redeemedDate"></span>
+          </div>
+          <button class="redeem-button" id="redeemButton" type="button">Redeem this coupon</button>
+          <p class="fine-print">No expiration date · Made especially for Mom</p>
+        </article>
+      </div>
+
+      <nav class="booklet-nav" aria-label="Coupon navigation">
+        <button class="nav-button" id="previousCoupon" type="button" aria-label="Previous coupon">←</button>
+        <div class="page-dots" id="pageDots" aria-hidden="true"></div>
+        <button class="nav-button" id="nextCoupon" type="button" aria-label="Next coupon">→</button>
+      </nav>
+    </section>
+  </main>
+
+  <dialog class="redeem-dialog" id="redeemDialog">
+    <div class="dialog-heart">♥</div>
+    <h2>Ready to enjoy this one?</h2>
+    <p id="dialogCouponTitle"></p>
+    <div class="dialog-actions">
+      <button class="dialog-cancel" id="cancelRedeem" type="button">Not yet</button>
+      <button class="dialog-confirm" id="confirmRedeem" type="button">Yes, redeem it</button>
+    </div>
+  </dialog>
+
+  <div class="confetti" id="confetti" aria-hidden="true"></div>
+  <script src="mom.js"></script>
+</body>
+</html>
